@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Ejercicios JavaScript</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @import "tailwindcss";
+    @layer base {
+       :root {
+        @apply text-sm;
+         line-height: 1.5;
+       }
+    }
+  </style>
+</head>
+
+<body class="bg-gray-700 bg-cover bg-center bg-fixed min-h-screen p-4 md:p-8 font-sans antialiased">
+
+  <!-- Apertura de etiqueta semántica corregida -->
+  <main class="max-w-6xl mx-auto text-center">
+    
+    <!-- Indicador de ubicación superior -->
+    <div class="w-full max-w-md mx-auto bg-yellow-400 text-black text-xs sm:text-sm font-bold py-2 px-4 rounded-full mb-6 md:mb-10 shadow-md uppercase tracking-wide">
+      Dashboard / Stack1
+    </div>
+    
+    <!-- Títulos Principales -->
+    <h1 class="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.8)] mb-2 uppercase">
+      Node JS
+    </h1>
+    <h2 class="text-white text-base sm:text-lg md:text-xl lg:text-2xl font-semibold drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)] mb-8 md:mb-12">
+      Cyrille Nyami Tchamba
+    </h2>
+
+    <!-- Grid Responsivo Ajustado (1 columna en móvil, 3 en pantallas md) -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start justify-center">
+        
+        <!-- SECCIÓN: PASO 1 -->
+        <section class="bg-white border border-gray-300 rounded-3xl p-5 shadow-md">
+            <div class="bg-violet-600 text-white font-black text-center py-2.5 px-4 text-lg rounded-xl mb-4 uppercase tracking-wider">
+                Paso 1
+            </div>
+            <ul class="space-y-2 text-sm mb-9">
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/gallitas/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Gallitas de la fortuna</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones-4.1/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Determinar número mayor</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.2/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Nivel de experiencia</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.3/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Palabras bonita</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.4/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Convertir números a letras.</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.5/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Ejecutar operación seleccionada</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.6/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Restaurante</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.7/" class="text-blue-700 underline hover:text-blue-900 transition-colors"> Múltiplos</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/condiciones4.8/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Juguemos Piedra, papel o tijera</a></li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN: PASO 2 -->
+        <section class="bg-white border border-gray-300 rounded-3xl p-4 shadow-sm">
+            <div class="bg-violet-600 text-white font-black text-center py-2.5 px-4 text-lg rounded-xl mb-4 uppercase tracking-wider">
+                Paso 2
+            </div>
+            <!-- Corregido: Se añadió space-y-2 para separar los enlaces verticalmente -->
+            <ul class="space-y-2 text-sm">
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.1/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Suma valores entre dos números</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.2/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Números pares del 100 al 0</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.3/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Factorial de un número</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.4/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Verificar si un número entre 2 y 100 es primo</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.5/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Calcular la secuencia de Fibonacci</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.6/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Muestra un string al revés</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.7/" class="text-blue-700 underline hover:text-blue-900 transition-colors"> Indica si un número es capicúa</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.8/" class="text-blue-700 underline hover:text-blue-900 transition-colors">Indica si la frase es palíndromo</a></li>
+                <li class="flex items-center bg-gray-100 p-2 rounded-lg border border-gray-200"><span class="text-blue-600 font-bold mr-2">•</span><a href="https://cyrille514.github.io/bucles7.9/" class="text-blue-700 underline hover:text-blue-900 transition-colors"> Suma todos los pares y los impares de un array</a></li>
+                
+        </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
